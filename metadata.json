@@ -1,0 +1,7 @@
+{
+  "name": "MathMind AI",
+  "description": "An intelligent math solver that provides step-by-step explanations, OCR for handwritten problems, and interactive graphing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
